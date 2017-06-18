@@ -2,4 +2,4 @@ This is a collection of user-submitted CSS stylesheets for vote.now widget. Feel
 
 Author | Name/Link _(Preferably on [jsfiddle.net](https://jsfiddle.net))_
 -- | --
-Fedor Indutny | [Upvote Widget](https://jsfiddle.net/indutny/kysg4h52/1/)
+Fedor Indutny | [Upvote Widget](https://jsfiddle.net/indutny/kysg4h52/2/)
